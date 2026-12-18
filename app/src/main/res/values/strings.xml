@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Data Firebase</string>
+    <string name="app_name">Data Siswa</string>
     <string name="entry_siswa">Tambah Siswa</string>
     <string name="back">Kembali</string>
     <string name="nama">Nama Siswa*</string>
