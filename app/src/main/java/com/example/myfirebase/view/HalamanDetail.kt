@@ -37,7 +37,8 @@ import com.example.myfirebase.viewmodel.DetailViewModel
 import com.example.myfirebase.viewmodel.PenyediaViewModel
 import com.example.myfirebase.viewmodel.StatusUiDetail
 import kotlinx.coroutines.launch
-
+import androidx.compose.material3.ExperimentalMaterial3Api
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun DetailScreen(
     navigateToEditItem: (Long) -> Unit,
