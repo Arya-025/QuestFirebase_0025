@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "145269152808",
+    "project_id": "questfirebase-cb893",
+    "storage_bucket": "questfirebase-cb893.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:145269152808:android:b1022c2aaa6bcc50f8291d",
+        "android_client_info": {
+          "package_name": "com.example.myfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDx_NRvF6jEst0ZkzRkh76VjqZq-wsT7p0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
